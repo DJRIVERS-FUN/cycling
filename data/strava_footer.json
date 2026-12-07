@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T20:17:17Z",
+  "updated_utc": "2026-12-07T02:24:41Z",
   "source": "Strava",
   "athlete_id": 3714458,
   "scope": "latest 60 activities; 7-day research window",
@@ -49,10 +49,10 @@
     "climbing_m_per_km": 1.6
   },
   "latest_60": {
-    "ride_count": 32,
-    "distance_km": 920.6,
-    "moving_hours": 38.8,
-    "elevation_m": 8871.2
+    "ride_count": 31,
+    "distance_km": 895.7,
+    "moving_hours": 37.8,
+    "elevation_m": 8640.2
   },
   "latest_ride": {
     "name": "Zwift - Zone Two Groove",

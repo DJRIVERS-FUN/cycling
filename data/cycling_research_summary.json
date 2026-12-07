@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T20:17:17Z",
+  "generated_utc": "2026-12-07T02:24:41Z",
   "model": "Cycling behavioural regulation micro-dashboard",
   "window_days": {
     "short": 7,
@@ -22,7 +22,7 @@
     "load_state": "light",
     "context_balance": {
       "indoor": 7,
-      "outdoor": 25
+      "outdoor": 24
     },
     "seven_day": {
       "distance_km": 23.6,
@@ -51,19 +51,6 @@
     }
   },
   "weekly_series": [
-    {
-      "week_start": "2026-09-14",
-      "distance_km": 82.4,
-      "moving_h": 3.2,
-      "elevation_m": 423.0,
-      "ride_count": 3,
-      "indoor_count": 1,
-      "outdoor_count": 2,
-      "training_tags": {
-        "tempo / hard": 1,
-        "Z2": 2
-      }
-    },
     {
       "week_start": "2026-09-21",
       "distance_km": 140.6,
@@ -193,6 +180,16 @@
       "training_tags": {
         "Z2": 1
       }
+    },
+    {
+      "week_start": "2026-12-07",
+      "distance_km": 0,
+      "moving_h": 0,
+      "elevation_m": 0,
+      "ride_count": 0,
+      "indoor_count": 0,
+      "outdoor_count": 0,
+      "training_tags": {}
     }
   ],
   "recent_rides": [
